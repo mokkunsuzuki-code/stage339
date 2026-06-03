@@ -724,28 +724,3 @@ fetch("./docs/stage335/watch-summary.json")
   </p>
 </section>
 
-<section id="stage339-deterministic-protocol-proof">
-  <h2>Stage339: Deterministic Protocol Proof</h2>
-
-  <p>
-    Stage339 verifies deterministic protocol behavior.
-  </p>
-
-  <p>
-    The same canonical input is evaluated twice. If both evaluations produce
-    the same canonical decision hash, deterministic_protocol.same_input_same_output
-    becomes true.
-  </p>
-
-  <ul>
-    <li>Input fingerprint SHA256</li>
-    <li>First decision SHA256</li>
-    <li>Second decision SHA256</li>
-    <li>same_input_same_output</li>
-  </ul>
-
-  <p>
-    This strengthens the Stage284 integration by proving that the same input
-    produces the same policy action output.
-  </p>
-</section>
